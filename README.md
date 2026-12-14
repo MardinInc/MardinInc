@@ -1,153 +1,99 @@
 <div align="center">
 
-<!-- АНИМИРОВАННАЯ ШАПКА В СТИЛЕ STEAM -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171a21,50:1b2838,100:66c0f4&height=220&section=header&text=MardinInc&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Vision%20%C2%B7%20Game%20Dev%20%C2%B7%20Machine%20Learning&descAlignY=58&descSize=18" width="100%"/>
+<!-- ЛЁГКАЯ ПЛАВНАЯ ШАПКА -->
+<img src="https://capsule-render.vercel.app/api?type=soft&color=1c1c1e&height=110&section=header&text=MardinInc&fontSize=42&fontColor=ffffff&animation=fadeIn&stroke=2c2c2e&strokeWidth=1" width="100%" />
 
-<!-- АНИМАЦИЯ ПЕЧАТАЮЩЕГОСЯ ТЕКСТА -->
+<!-- АНИМАЦИЯ НАПРАВЛЕНИЙ -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=66C0F4&center=true&vCenter=true&repeat=true&width=600&lines=%F0%9F%8E%AE+Currently+In-Game%3A+Unreal+Engine+%26+PyTorch;%F0%9F%8E%AF+Training+YOLO+Detectors+on+GPU...;%F0%9F%A4%96+Building+Neural+Networks+%26+AI+Systems;%F0%9F%8C%90+Crafting+Fast+Backends+with+.NET+%26+FastAPI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=8E8E93&center=true&vCenter=true&repeat=true&width=420&height=30&lines=Computer+Vision+%C2%B7+Game+Dev+%C2%B7+ML;GPU+Inference+%C2%B7+YOLO+%C2%B7+Deep+Learning;Unreal+Engine+%C2%B7+Unity+%C2%B7+.NET" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- СТАТУС-БАР ПРОФИЛЯ (КАК В STEAM) -->
-<img src="https://img.shields.io/badge/STATUS-IN--GAME%3A%20CODING-5c7e10?style=for-the-badge&labelColor=171a21&logo=steam&logoColor=66c0f4" />
-<img src="https://img.shields.io/badge/%F0%9F%93%8D%20LOCATION-TOP%20SECRET-1b2838?style=for-the-badge&labelColor=171a21" />
-<img src="https://img.shields.io/badge/%F0%9F%92%AD%20MOOD-BRUH-66c0f4?style=for-the-badge&labelColor=171a21" />
-<img src="https://komarev.com/ghpvc/?username=MardinInc&label=PROFILE%20VIEWS&color=2a475e&style=for-the-badge" />
+`📍 top secret` &nbsp;·&nbsp; `💭 bruh`
+
+<br/><br/>
+
+<!-- ОСНОВНЫЕ ТЕХНОЛОГИИ (ОРИГИНАЛЬНАЯ ПАЛИТРА) -->
+![Python](https://img.shields.io/badge/Python-0a84ff?style=for-the-badge&labelColor=1c1c1e&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-5e5ce6?style=for-the-badge&labelColor=1c1c1e&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C++-64d2ff?style=for-the-badge&labelColor=1c1c1e&logo=cplusplus&logoColor=white)
+![Unreal](https://img.shields.io/badge/Unreal-ffffff?style=for-the-badge&labelColor=1c1c1e&logo=unrealengine&logoColor=black)
+![Unity](https://img.shields.io/badge/Unity-30d158?style=for-the-badge&labelColor=1c1c1e&logo=unity&logoColor=white)
 
 </div>
 
 <br/>
 
-<!-- РАЗДЕЛИТЕЛЬНАЯ НЕОНОВАЯ ЛИНИЯ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<!-- ТОНКИЙ АНИМИРОВАННЫЙ РАЗДЕЛИТЕЛЬ -->
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" height="2" />
 
-## 🏆 Витрина специализаций `Featured Showcase`
+<br/>
 
-<table>
+<!-- КАРТОЧКИ НАПРАВЛЕНИЙ 2x2 -->
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🎯 Computer Vision</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black&labelColor=1b2838" />
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white&labelColor=1b2838" />
-        <img src="https://img.shields.io/badge/CUDA_GPU-76B900?style=flat-square&logo=nvidia&logoColor=white&labelColor=1b2838" />
-      </p>
-      <ul>
-        <li>Разметка датасетов и подготовка пайплайнов данных</li>
-        <li>Обучение и тонкая настройка детекторов объектов (<b>YOLO</b>)</li>
-        <li>Высокопроизводительный инференс на <b>GPU</b> в реальном времени</li>
-      </ul>
+      <h3>🎯 Computer Vision</h3>
+      <sub>Разметка датасетов, обучение детекторов,<br/>высокоскоростной инференс на GPU · <b>YOLO</b></sub>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🤖 Machine Learning</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white&labelColor=1b2838" />
-        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white&labelColor=1b2838" />
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white&labelColor=1b2838" />
-      </p>
-      <ul>
-        <li>Проектирование и обучение глубоких нейросетей</li>
-        <li>Анализ данных, классический ML и математическое моделирование</li>
-        <li>Стек: <b>PyTorch · TensorFlow · NumPy · scikit-learn</b></li>
-      </ul>
+      <h3>🤖 Machine Learning</h3>
+      <sub><b>PyTorch</b> · <b>TensorFlow</b> · <b>OpenCV</b><br/><b>NumPy</b> · <b>scikit-learn</b></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🎮 Game Development</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Unreal_Engine-FFFFFF?style=flat-square&logo=unrealengine&logoColor=white&labelColor=1b2838" />
-        <img src="https://img.shields.io/badge/Unity-66c0f4?style=flat-square&logo=unity&logoColor=white&labelColor=1b2838" />
-        <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white&labelColor=1b2838" />
-      </p>
-      <ul>
-        <li>Разработка игровых механик и прототипов на <b>C++</b> и <b>C#</b></li>
-        <li>Работа с движками <b>Unreal Engine</b> и <b>Unity</b></li>
-        <li>3D-моделирование и подготовка ассетов в <b>Blender</b></li>
-      </ul>
+      <h3>🎮 Game Dev</h3>
+      <sub><b>Unreal Engine</b> · <b>Unity</b> · <b>Blender</b></sub>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🌐 Backend & Web</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white&labelColor=1b2838" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white&labelColor=1b2838" />
-        <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white&labelColor=1b2838" />
-      </p>
-      <ul>
-        <li>Создание быстрых REST API для ML-моделей на <b>FastAPI</b></li>
-        <li>Надёжный бэкенд и веб-приложения на <b>C# / .NET / Blazor</b></li>
-        <li>Контейнеризация и деплой сервисов через <b>Docker</b></li>
-      </ul>
+      <h3>🌐 Backend & Web</h3>
+      <sub><b>C# / .NET</b> · <b>FastAPI</b> · <b>Blazor</b></sub>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<!-- РАЗДЕЛИТЕЛЬНАЯ НЕОНОВАЯ ЛИНИЯ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" height="2" />
 
-## 🎒 Инвентарь `Tech Stack & Tools`
+<br/>
 
 <div align="center">
 
-#### Языки и Игровые Движки
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=py,cs,cpp,unreal,unity,blender&theme=dark" />
-</a>
+### Стек
 
-#### AI / Computer Vision / Data Science
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
-</a>
+<!-- АККУРАТНЫЙ РЯД ИКОНОК КАК В ВИТРИНЕ -->
+<p>
+  <img src="https://skillicons.dev/icons?i=py,cpp,cs,pytorch,tensorflow,opencv,unreal,unity,blender,dotnet,fastapi,docker,git,visualstudio&theme=dark&perline=7" />
+</p>
+
 <br/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=66c0f4&labelColor=171a21" />
-<img src="https://img.shields.io/badge/YOLOv8%20%2F%20v11-1b2838?style=for-the-badge&logo=ultralytics&logoColor=66c0f4&labelColor=171a21" />
 
-#### Backend, Инфраструктура и Инструменты
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=dotnet,fastapi,docker,git,visualstudio,vscode&theme=dark" />
-</a>
+<!-- ТВОИ ОРИГИНАЛЬНЫЕ БЕЙДЖИ ПО ГРУППАМ -->
+![OpenCV](https://img.shields.io/badge/OpenCV-bf5af2?style=flat-square&labelColor=1c1c1e&logo=opencv&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-ff9f0a?style=flat-square&labelColor=1c1c1e&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-ff9f0a?style=flat-square&labelColor=1c1c1e&logo=tensorflow&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-0a84ff?style=flat-square&labelColor=1c1c1e&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-ff9f0a?style=flat-square&labelColor=1c1c1e&logo=scikitlearn&logoColor=white)
+<br/>
+![.NET](https://img.shields.io/badge/.NET-5e5ce6?style=flat-square&labelColor=1c1c1e&logo=dotnet&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-30d158?style=flat-square&labelColor=1c1c1e&logo=fastapi&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-5e5ce6?style=flat-square&labelColor=1c1c1e&logo=blazor&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0a84ff?style=flat-square&labelColor=1c1c1e&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-ff453a?style=flat-square&labelColor=1c1c1e&logo=git&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-bf5af2?style=flat-square&labelColor=1c1c1e&logo=visualstudio&logoColor=white)
 
 </div>
 
 <br/>
 
-<!-- РАЗДЕЛИТЕЛЬНАЯ НЕОНОВАЯ ЛИНИЯ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 📊 Статистика игрока `Player Stats`
-
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=MardinInc&show_icons=true&theme=tokyonight&hide_border=true&bg_color=171a21&title_color=66c0f4&icon_color=66c0f4&text_color=c7d5e0" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MardinInc&layout=compact&theme=tokyonight&hide_border=true&bg_color=171a21&title_color=66c0f4&text_color=c7d5e0" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=MardinInc&theme=tokyonight&hide_border=true&background=171A21&ring=66C0F4&fire=66C0F4&currStreakLabel=66C0F4" alt="GitHub Streak" />
-</div>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" height="2" />
 
 <br/>
 
-<!-- АНИМАЦИЯ ЗМЕЙКИ ПО КОММИТАМ (ОПЦИОНАЛЬНО) -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%">
-  </picture>
-</div>
-
-<br/>
-
-<!-- ЦИТАТА И ФУТЕР -->
-<div align="center">
-
-> *"The only way to do great work is to love what you do."*  
-> — **Steve Jobs**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:66c0f4,50:1b2838,100:171a21&height=110&section=footer" width="100%"/>
-
+  <sub><i>"The only way to do great work is to love what you do."</i></sub><br/>
+  <sub><b>— Steve Jobs</b></sub>
 </div>

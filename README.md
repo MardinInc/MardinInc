@@ -218,7 +218,7 @@ runtime_mode: Building in silence
 
 ---
 
-###### `08 // LIVE TELEMETRY & REPOSITORY METRICS`
+###### `08 // LIVE TELEMETRY & ANNUAL CADENCE`
 
 <div align="center">
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=MardinInc&show_icons=true&hide_border=false&border_radius=4&bg_color=0D0D0F&border_color=27272A&title_color=C6A87C&icon_color=C6A87C&text_color=D4D4D8" alt="Metrics" />
@@ -229,11 +229,11 @@ runtime_mode: Building in silence
   <img src="https://streak-stats.demolab.com?user=MardinInc&hide_border=false&border_radius=4&background=0D0D0F&border=27272A&stroke=27272A&ring=C6A87C&fire=C6A87C&currStreakNum=F4F4F6&sideNums=F4F4F6&currStreakLabel=C6A87C&sideLabels=8E8E93&dates=71717A" width="99%" alt="Contribution Continuity" />
 </div>
 
+<!-- ГОДОВАЯ СЕЙСМОГРАММА КОММИТОВ (365 ДНЕЙ) -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MardinInc&bg_color=0D0D0F&color=A1A1AA&line=C6A87C&point=F4F4F6&area=true&area_color=C6A87C&hide_border=false&border_color=27272A&radius=4&custom_title=COMMIT%20CADENCE%20%2F%2F%20LAST%2031%20DAYS" width="99%" alt="Commit Cadence" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MardinInc&days=365&height=290&bg_color=0D0D0F&color=A1A1AA&line=C6A87C&point=F4F4F6&area=true&area_color=C6A87C&hide_border=false&border_color=27272A&radius=4&custom_title=ANNUAL%20COMMIT%20TELEMETRY%20%2F%2F%20365%20DAYS" width="99%" alt="Annual Commit Cadence" />
 </div>
 
-<br/>
 
 ---
 

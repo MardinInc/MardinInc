@@ -1,219 +1,54 @@
 <div align="center">
-
-<!-- SHIMMERING EDITORIAL MASTHEAD -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0F,50:16161A,100:0D0D0F&height=155&section=header&text=M%20A%20R%20D%20I%20N%20%20%20I%20N%20C&fontSize=34&fontColor=F4F4F6&animation=twinkling&fontAlignY=44&desc=COMPUTER%20VISION%20%20%C2%B7%20%20NEURAL%20ARCHITECTURES%20%20%C2%B7%20%20REAL-TIME%203D%20%20%C2%B7%20%20SYSTEMS&descSize=11&descAlignY=68" width="100%" />
-
+IT
+<sub>MardinInc · Computer Vision · Game Dev · ML</sub>
 <br/>
-
-<!-- MINIMAL METADATA STRIP -->
-<img src="https://img.shields.io/badge/COORDINATES-TOP%20SECRET-141417?style=flat-square&labelColor=0D0D0F" />
-<img src="https://img.shields.io/badge/STATE-BRUH-141417?style=flat-square&labelColor=0D0D0F" />
-<img src="https://img.shields.io/badge/RUNTIME-AUTONOMOUS-C6A87C?style=flat-square&labelColor=0D0D0F" />
-<img src="https://komarev.com/ghpvc/?username=MardinInc&label=SESSION%20ID&color=141417&style=flat-square&labelColor=0D0D0F" />
-
-<br/><br/>
-
-<!-- SIGNATURE TECHNOLOGY PILLARS -->
-<img src="https://img.shields.io/badge/PYTHON-141417?style=for-the-badge&logo=python&logoColor=C6A87C" />
-<img src="https://img.shields.io/badge/C%2B%2B-141417?style=for-the-badge&logo=cplusplus&logoColor=C6A87C" />
-<img src="https://img.shields.io/badge/C%23%20%2F%20.NET-141417?style=for-the-badge&logo=dotnet&logoColor=C6A87C" />
-<img src="https://img.shields.io/badge/PYTORCH-141417?style=for-the-badge&logo=pytorch&logoColor=C6A87C" />
-<img src="https://img.shields.io/badge/UNREAL%20ENGINE-141417?style=for-the-badge&logo=unrealengine&logoColor=C6A87C" />
-<img src="https://img.shields.io/badge/UNITY-141417?style=for-the-badge&logo=unity&logoColor=C6A87C" />
-
+`📍 top secret`  ·  `💭 bruh`
+<br/>
+![Python](https://img.shields.io/badge/Python-0a84ff?style=flat-square&labelColor=1c1c1e&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-5e5ce6?style=flat-square&labelColor=1c1c1e&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C++-64d2ff?style=flat-square&labelColor=1c1c1e&logo=cplusplus&logoColor=white)
+![Unreal](https://img.shields.io/badge/Unreal-ffffff?style=flat-square&labelColor=1c1c1e&logo=unrealengine&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-30d158?style=flat-square&labelColor=1c1c1e&logo=unity&logoColor=white)
 </div>
-
 <br/>
-
-<!-- BESPOKE ANIMATED VECTOR INSTRUMENT CLUSTER -->
+---
+<table>
+<tr>
+<td width="50%" valign="top">
+🎯 Computer Vision
+Разметка, обучение детекторов,
+инференс на GPU · YOLO
+🎮 Game Dev
+Unreal Engine · Unity · Blender
+</td>
+<td width="50%" valign="top">
+🤖 Machine Learning
+PyTorch · TensorFlow · OpenCV
+NumPy · scikit-learn
+🌐 Backend & Web
+C# / .NET · FastAPI · Blazor
+</td>
+</tr>
+</table>
+<br/>
+---
+Стек
+![OpenCV](https://img.shields.io/badge/OpenCV-bf5af2?style=flat-square&labelColor=1c1c1e&logo=opencv&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-ff9f0a?style=flat-square&labelColor=1c1c1e&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-ff9f0a?style=flat-square&labelColor=1c1c1e&logo=tensorflow&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-0a84ff?style=flat-square&labelColor=1c1c1e&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-ff9f0a?style=flat-square&labelColor=1c1c1e&logo=scikitlearn&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-5e5ce6?style=flat-square&labelColor=1c1c1e&logo=dotnet&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-30d158?style=flat-square&labelColor=1c1c1e&logo=fastapi&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-5e5ce6?style=flat-square&labelColor=1c1c1e&logo=blazor&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0a84ff?style=flat-square&labelColor=1c1c1e&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-ff453a?style=flat-square&labelColor=1c1c1e&logo=git&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-bf5af2?style=flat-square&labelColor=1c1c1e&logo=visualstudio&logoColor=white)
+<br/>
+---
 <div align="center">
-  <img src="./assets/vision-core.svg" width="100%" alt="MardinInc Visual & Neural Telemetry HUD" />
+<sub>"The only way to do great work is to love what you do."</sub>
+<div align="center">
+<sub>– Steve Jobs<sub>
 </div>
-
-<br/>
-
----
-
-###### `01 // AUTONOMOUS EXECUTION CONSOLE`
-
-<!-- MULTI-LINE SELF-TYPING TERMINAL SCREEN -->
-<table width="100%">
-  <tr>
-    <td align="center" bgcolor="#0D0D0F">
-      <a href="https://git.io/typing-svg">
-        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=12.5&duration=1300&pause=950&color=C6A87C&background=0D0D0F&center=false&vCenter=true&multiline=true&repeat=true&width=860&height=112&groups=4,4&lines=%3E+BOOTING+MARDININC+CORE+RUNTIME+%5BCUDA+%2F%2F+FP16%5D+...........+OK;%3E+PERCEPTION+UNIT+%3A%3A+CUSTOM+YOLO+DETECTOR+LOCKED+%281.8ms%29;%3E+SIMULATION+LINK+%3A%3A+UNREAL+C%2B%2B+%26+UNITY+RUNTIME+SYNCED;%3E+SERVICE+GATEWAY+%3A%3A+.NET+CORE+%26+FASTAPI+CLUSTER+ACTIVE;%3E+MOUNTING+NEURAL+PIPELINE+%5BPYTORCH+%2F%2F+TENSORFLOW%5D+........+OK;%3E+SPATIAL+ASSETS+%3A%3A+BLENDER+3D+GEOMETRY+STREAM+VERIFIED;%3E+ORCHESTRATION+%3A%3A+DOCKER+CONTAINERS+ISOLATED+%26+ARMED;%3E+SYSTEM+DIRECTIVE+%3A%3A+PRECISION+ENGINEERING+%2F%2F+ZERO+BLOAT" width="100%" alt="Live Execution Console" />
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-###### `02 — 05 // PRACTICE DOMAINS`
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <sub><code>02 // PERCEPTION</code></sub>
-      <h3>Computer Vision</h3>
-      <p><sub>Проектирование пайплайнов разметки, обучение и тонкая доводка кастомных детекторов объектов, профилирование и высокоскоростной real-time инференс видеопотоков на GPU.</sub></p>
-      <p><kbd>YOLO</kbd> <kbd>OpenCV</kbd> <kbd>GPU Inference</kbd> <kbd>Dataset Curation</kbd></p>
-    </td>
-    <td width="50%" valign="top">
-      <sub><code>03 // INTELLIGENCE</code></sub>
-      <h3>Machine Learning</h3>
-      <p><sub>Построение и обучение глубоких нейросетевых архитектур, классические алгоритмы машинного обучения, векторная обработка сигналов и численное моделирование.</sub></p>
-      <p><kbd>PyTorch</kbd> <kbd>TensorFlow</kbd> <kbd>NumPy</kbd> <kbd>scikit-learn</kbd></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><code>04 // SIMULATION & RUNTIME</code></sub>
-      <h3>Game Development</h3>
-      <p><sub>Разработка игровых механик, физики, шейдерной логики и интерактивных симуляций на C++ и C#. Полный пайплайн подготовки твердотельных и игровых 3D-ассетов.</sub></p>
-      <p><kbd>Unreal Engine</kbd> <kbd>Unity</kbd> <kbd>C++</kbd> <kbd>C#</kbd> <kbd>Blender</kbd></p>
-    </td>
-    <td width="50%" valign="top">
-      <sub><code>05 // INFRASTRUCTURE</code></sub>
-      <h3>Backend & Web Systems</h3>
-      <p><sub>Разработка асинхронных шлюзов для ML-моделей, строгих корпоративных API и клиент-серверных веб-приложений с контейнеризацией и воспроизводимым деплоем.</sub></p>
-      <p><kbd>.NET</kbd> <kbd>FastAPI</kbd> <kbd>Blazor</kbd> <kbd>Docker</kbd></p>
-    </td>
-  </tr>
-</table>
-
----
-
-###### `06 // SYSTEM CONVERGENCE TOPOLOGY`
-
-<sub>Архитектурная связка синтетических 3D-сред, нейросетевого ядра и продакшен-рантаймов:</sub>
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#141417', 'primaryTextColor': '#F4F4F6', 'primaryBorderColor': '#C6A87C', 'lineColor': '#71717A', 'secondaryColor': '#0D0D0F', 'tertiaryColor': '#0D0D0F', 'clusterBkg': '#0D0D0F', 'clusterBorder': '#27272A', 'fontFamily': 'JetBrains Mono, monospace', 'fontSize': '12px'}}}%%
-flowchart LR
-    subgraph S1["I · SYNTHESIS & CAPTURE"]
-        A["3D Worlds & Assets<br/>Blender · Unreal"]
-        B["Optical Streams<br/>OpenCV · Curation"]
-    end
-
-    subgraph S2["II · NEURAL ENGINE"]
-        C["Deep Training<br/>PyTorch · TensorFlow"]
-        D["GPU Detection<br/>YOLO · Low-Latency"]
-    end
-
-    subgraph S3["III · EXECUTION LAYER"]
-        E["Interactive Runtime<br/>Unreal C++ · Unity C#"]
-        F["Service Mesh<br/>FastAPI · .NET · Docker"]
-    end
-
-    A --> C
-    B --> C
-    C --> D
-    D --> E
-    D --> F
-```
-
----
-
-###### `07 // FORMAL OPTIMIZATION OBJECTIVE`
-
-<sub>Математический критерий систем реального времени — минимизация ошибки локализации и классификации в рамках жёсткого бюджета кадра:</sub>
-
-$$\min_{\theta} \; \Big( \lambda_{\text{box}}\mathcal{L}_{\text{CIoU}}(\theta) + \lambda_{\text{cls}}\mathcal{L}_{\text{BCE}}(\theta) + \lambda_{\text{dfl}}\mathcal{L}_{\text{DFL}}(\theta) \Big) \quad \text{subject to} \quad \Delta t_{\text{GPU}}(x; \theta) \le \tau_{\text{frame}}$$
-
----
-
-###### `08 // INTERACTIVE VAULT & SPECIFICATIONS`
-
-<details>
-  <summary><b>◆ &nbsp;COMPLETE TECHNOLOGY MATRIX &nbsp;—&nbsp; BY ABSTRACTION LAYER</b></summary>
-  <br/>
-  <table width="100%">
-    <tr>
-      <td width="28%"><sub><b>CORE LANGUAGES</b></sub></td>
-      <td>
-        <img src="https://img.shields.io/badge/Python-141417?style=flat-square&logo=python&logoColor=C6A87C" />
-        <img src="https://img.shields.io/badge/C%2B%2B-141417?style=flat-square&logo=cplusplus&logoColor=C6A87C" />
-        <img src="https://img.shields.io/badge/C%23-141417?style=flat-square&logo=dotnet&logoColor=C6A87C" />
-      </td>
-    </tr>
-    <tr>
-      <td><sub><b>VISION & NEURAL COMPUTE</b></sub></td>
-      <td>
-        <img src="https://img.shields.io/badge/YOLO_Detectors-141417?style=flat-square&logo=ultralytics&logoColor=C6A87C" />
-        <img src="https://img.shields.io/badge/PyTorch-141417?style=flat-square&logo=pytorch&logoColor=C6A87C" />
-        <img src="https://img.shields.io/badge/TensorFlow-141417?style=flat-square&logo=tensorflow&logoColor=C6A87C" />
-        <img src="https://img.shields.io/badge/OpenCV-141417?style=flat-square&logo=opencv&logoColor=C6A87C" />
-        <img src="https://img.shields.io/badge/NumPy-141417?style=flat-square&logo=numpy&logoColor=C6A87C" />
-        <img src="https://img.shields.io/badge/scikit--learn-141417?style=flat-square&logo=scikitlearn&logoColor=C6A87C" />
-      </td>
-    </tr>
-    <tr>
-      <td><sub><b>3D ENGINES & SPATIAL</b></sub></td>
-      <td>
-        <img src="https://img.shields.io/badge/Unreal_Engine-141417?style=flat-square&logo=unrealengine&logoColor=C6A87C" />
-        <img src="https://img.shields.io/badge/Unity-141417?style=flat-square&logo=unity&logoColor=C6A87C" />
-        <img src="https://img.shields.io/badge/Blender-141417?style=flat-square&logo=blender&logoColor=C6A87C" />
-      </td>
-    </tr>
-    <tr>
-      <td><sub><b>BACKEND & DEVOPS</b></sub></td>
-      <td>
-        <img src="https://img.shields.io/badge/.NET_Core-141417?style=flat-square&logo=dotnet&logoColor=C6A87C" />
-        <img src="https://img.shields.io/badge/FastAPI-141417?style=flat-square&logo=fastapi&logoColor=C6A87C" />
-        <img src="https://img.shields.io/badge/Blazor-141417?style=flat-square&logo=blazor&logoColor=C6A87C" />
-        <img src="https://img.shields.io/badge/Docker-141417?style=flat-square&logo=docker&logoColor=C6A87C" />
-        <img src="https://img.shields.io/badge/Git-141417?style=flat-square&logo=git&logoColor=C6A87C" />
-        <img src="https://img.shields.io/badge/Visual_Studio-141417?style=flat-square&logo=visualstudio&logoColor=C6A87C" />
-      </td>
-    </tr>
-  </table>
-</details>
-
-<details>
-  <summary><b>◆ &nbsp;R&D BLUEPRINTS &nbsp;—&nbsp; APPLIED ENGINEERING SCENARIOS</b></summary>
-  <br/>
-  <table width="100%">
-    <tr>
-      <td width="30%"><b>High-FPS Video Perception</b></td>
-      <td><sub>Асинхронный захват кадров, батчинг и детекция объектов в реальном времени с минимальным джиттером задержки на GPU.</sub></td>
-    </tr>
-    <tr>
-      <td><b>Synthetic Data & Sim2Real</b></td>
-      <td><sub>Генерация сложных 3D-сцен, освещения и ракурсов в Blender / Unreal Engine для обучения устойчивых CV-моделей.</sub></td>
-    </tr>
-    <tr>
-      <td><b>Hybrid AI Microservices</b></td>
-      <td><sub>Связка высокоскоростного инференс-контура на Python/FastAPI с надёжным бизнес-ядром и интерфейсами на .NET и Blazor.</sub></td>
-    </tr>
-  </table>
-</details>
-
-<details>
-  <summary><b>◆ &nbsp;SYSTEM MANIFEST &nbsp;—&nbsp; RAW IDENTITY</b></summary>
-  <br/>
-
-```yaml
-identity:       MardinInc
-designation:    Applied AI, Vision & Real-Time Systems Engineer
-location:       [CLASSIFIED // TOP SECRET]
-internal_state: "bruh"
-
-design_rules:
-  - Latency is a feature, not an afterthought
-  - Clean data beats complex architectures
-  - Zero visual noise, maximum signal
-```
-</details>
-
-<br/>
-
-<!-- PULSING MINIMAL SIGNAL FOOTER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=blur&color=0:0D0D0F,50:C6A87C,100:0D0D0F&height=28&section=footer" width="100%" />
-  <br/>
-  <sub><i>"The only way to do great work is to love what you do."</i></sub><br/>
-  <sub><b>— S T E V E &nbsp; J O B S</b></sub>
-  <br/><br/>
-  <sub><code>MARDININC &nbsp;·&nbsp; ALL SUBSYSTEMS NOMINAL</code></sub>
 </div>

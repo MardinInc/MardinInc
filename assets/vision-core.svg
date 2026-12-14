@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280">
+  <defs>
+    <linearGradient id="radarSweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C6A87C" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#C6A87C" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="goldFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3A3125"/>
+      <stop offset="60%" stop-color="#C6A87C"/>
+      <stop offset="100%" stop-color="#F4F4F6"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .lbl  { font-size: 10px; fill: #8E8E93; letter-spacing: 1.4px; }
+      .val  { font-size: 10px; fill: #F4F4F6; letter-spacing: 1px; }
+      .gold { font-size: 10px; fill: #C6A87C; letter-spacing: 1.2px; }
+      .tiny { font-size: 8.5px; fill: #C6A87C; letter-spacing: 0.8px; }
+      .dim  { font-size: 8.5px; fill: #52525B; letter-spacing: 0.8px; }
+    </style>
+  </defs>
+
+  <!-- OUTER ANODIZED FRAME -->
+  <rect x="0.5" y="0.5" width="959" height="279" rx="6" fill="#0D0D0F" stroke="#27272A" stroke-width="1"/>
+  <line x1="0" y1="34" x2="960" y2="34" stroke="#27272A" stroke-width="1"/>
+  <line x1="312" y1="34" x2="312" y2="280" stroke="#27272A" stroke-width="1"/>
+  <line x1="648" y1="34" x2="648" y2="280" stroke="#27272A" stroke-width="1"/>
+
+  <!-- TOP STATUS HEADER -->
+  <text x="20" y="21" class="mono lbl">MARDININC // VISUAL PERCEPTION &amp; NEURAL RUNTIME</text>
+  <circle cx="818" cy="17" r="3.2" fill="#C6A87C">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="830" y="21" class="mono gold">REAL-TIME · 60HZ</text>
+
+  <!-- ========================================================= -->
+  <!-- PANEL 01: COMPUTER VISION RADAR & YOLO BOUNDING BOX LOCK  -->
+  <!-- ========================================================= -->
+  <text x="20" y="56" class="mono gold">01 // PERCEPTION HUD</text>
+  <text x="228" y="56" class="mono dim">LOCK: ACTIVE</text>
+
+  <!-- Radar Grid -->
+  <circle cx="156" cy="162" r="82" fill="#111114" stroke="#27272A" stroke-width="1"/>
+  <circle cx="156" cy="162" r="56" fill="none" stroke="#1E1E24" stroke-width="1" stroke-dasharray="3 3"/>
+  <circle cx="156" cy="162" r="28" fill="none" stroke="#1E1E24" stroke-width="1"/>
+  <line x1="64" y1="162" x2="248" y2="162" stroke="#1C1C22" stroke-width="1"/>
+  <line x1="156" y1="70" x2="156" y2="254" stroke="#1C1C22" stroke-width="1"/>
+
+  <!-- Rotating Scanner Sweep -->
+  <g>
+    <path d="M156,162 L156,80 A82,82 0 0,1 227,121 Z" fill="url(#radarSweep)"/>
+    <line x1="156" y1="162" x2="156" y2="80" stroke="#C6A87C" stroke-width="1.3"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 156 162" to="360 156 162" dur="5.5s" repeatCount="indefinite"/>
+  </g>
+  <circle cx="156" cy="162" r="2.5" fill="#F4F4F6"/>
+
+  <!-- Target 01: YOLO Detection Brackets -->
+  <g>
+    <path d="M174,116 L174,110 L180,110 M210,110 L216,110 L216,116 M216,134 L216,140 L210,140 M180,140 L174,140 L174,134" fill="none" stroke="#C6A87C" stroke-width="1.3"/>
+    <circle cx="195" cy="125" r="2.2" fill="#C6A87C"/>
+    <text x="174" y="105" class="mono tiny">OBJ_01 · 0.99</text>
+    <animate attributeName="opacity" values="0.35;1;0.9;0.35" dur="5.5s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Target 02: Secondary Tracking Lock -->
+  <g>
+    <path d="M98,176 L98,171 L103,171 M129,171 L134,171 L134,176 M134,193 L134,198 L129,198 M103,198 L98,198 L98,193" fill="none" stroke="#F4F4F6" stroke-width="1"/>
+    <circle cx="116" cy="184.5" r="2" fill="#F4F4F6"/>
+    <text x="96" y="210" class="mono dim">TRK_04 · 0.97</text>
+    <animate attributeName="opacity" values="0.95;0.3;0.85;0.95" dur="5.5s" repeatCount="indefinite"/>
+  </g>
+
+  <text x="20" y="264" class="mono dim">FOV: 120°  ·  YOLO TENSOR STREAM</text>
+
+  <!-- ========================================================= -->
+  <!-- PANEL 02: ANIMATED NEURAL TOPOLOGY (SIGNAL PACKET FLOW)   -->
+  <!-- ========================================================= -->
+  <text x="332" y="56" class="mono gold">02 // NEURAL TENSOR FLOW</text>
+  <text x="556" y="56" class="mono dim">FP16 GRAPH</text>
+
+  <!-- Static Structural Synapses -->
+  <g stroke="#202026" stroke-width="1">
+    <line x1="364" y1="100" x2="446" y2="88"/>
+    <line x1="364" y1="100" x2="446" y2="126"/>
+    <line x1="364" y1="142" x2="446" y2="88"/>
+    <line x1="364" y1="142" x2="446" y2="164"/>
+    <line x1="364" y1="184" x2="446" y2="126"/>
+    <line x1="364" y1="184" x2="446" y2="202"/>
+    <line x1="364" y1="226" x2="446" y2="164"/>
+    <line x1="364" y1="226" x2="446" y2="236"/>
+
+    <line x1="446" y1="88"  x2="532" y2="108"/>
+    <line x1="446" y1="126" x2="532" y2="108"/>
+    <line x1="446" y1="126" x2="532" y2="152"/>
+    <line x1="446" y1="164" x2="532" y2="152"/>
+    <line x1="446" y1="164" x2="532" y2="196"/>
+    <line x1="446" y1="202" x2="532" y2="196"/>
+    <line x1="446" y1="236" x2="532" y2="226"/>
+
+    <line x1="532" y1="108" x2="608" y2="128"/>
+    <line x1="532" y1="152" x2="608" y2="128"/>
+    <line x1="532" y1="152" x2="608" y2="168"/>
+    <line x1="532" y1="196" x2="608" y2="168"/>
+    <line x1="532" y1="196" x2="608" y2="208"/>
+    <line x1="532" y1="226" x2="608" y2="208"/>
+  </g>
+
+  <!-- Animated Gold Tensor Pulses -->
+  <g fill="none" stroke="#C6A87C" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="14 76">
+    <path d="M364,100 L446,126 L532,152 L608,128">
+      <animate attributeName="stroke-dashoffset" from="180" to="0" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M364,184 L446,164 L532,108 L608,168">
+      <animate attributeName="stroke-dashoffset" from="180" to="0" dur="3.1s" repeatCount="indefinite"/>
+    </path>
+    <path d="M364,226 L446,202 L532,196 L608,208">
+      <animate attributeName="stroke-dashoffset" from="180" to="0" dur="2.3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M364,142 L446,88 L532,152 L608,168" stroke="#F4F4F6" stroke-width="1.1">
+      <animate attributeName="stroke-dashoffset" from="180" to="0" dur="3.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Layer 1 Nodes (Input) -->
+  <g fill="#141417" stroke="#8E8E93" stroke-width="1.2">
+    <circle cx="364" cy="100" r="4.5"/>
+    <circle cx="364" cy="142" r="4.5"/>
+    <circle cx="364" cy="184" r="4.5"/>
+    <circle cx="364" cy="226" r="4.5"/>
+  </g>
+
+  <!-- Layer 2 Nodes (Hidden I) -->
+  <g fill="#141417" stroke="#C6A87C" stroke-width="1.2">
+    <circle cx="446" cy="88"  r="4.5"/>
+    <circle cx="446" cy="126" r="5">
+      <animate attributeName="fill" values="#141417;#C6A87C;#141417" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="446" cy="164" r="5">
+      <animate attributeName="fill" values="#141417;#C6A87C;#141417" dur="3.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="446" cy="202" r="4.5"/>
+    <circle cx="446" cy="236" r="4.5"/>
+  </g>
+
+  <!-- Layer 3 Nodes (Hidden II) -->
+  <g fill="#141417" stroke="#C6A87C" stroke-width="1.2">
+    <circle cx="532" cy="108" r="4.5"/>
+    <circle cx="532" cy="152" r="5">
+      <animate attributeName="fill" values="#C6A87C;#141417;#C6A87C" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="532" cy="196" r="4.5"/>
+    <circle cx="532" cy="226" r="4.5"/>
+  </g>
+
+  <!-- Layer 4 Nodes (Output) -->
+  <g fill="#C6A87C" stroke="#F4F4F6" stroke-width="1.2">
+    <circle cx="608" cy="128" r="5">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="608" cy="168" r="5">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="608" cy="208" r="5">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="332" y="264" class="mono dim">PYTORCH · TENSORFLOW · LATENT PIPELINE</text>
+
+  <!-- ========================================================= -->
+  <!-- PANEL 03: OSCILLOSCOPE & REAL-TIME SUBSYSTEM LOAD         -->
+  <!-- ========================================================= -->
+  <text x="668" y="56" class="mono gold">03 // RUNTIME OSCILLOSCOPE</text>
+  <text x="888" y="56" class="mono dim">1.8 MS</text>
+
+  <!-- Oscilloscope Viewport -->
+  <rect x="668" y="70" width="272" height="74" rx="3" fill="#09090B" stroke="#27272A" stroke-width="1"/>
+  <line x1="668" y1="107" x2="940" y2="107" stroke="#18181C" stroke-width="1"/>
+  <line x1="736" y1="70" x2="736" y2="144" stroke="#151519" stroke-width="1"/>
+  <line x1="804" y1="70" x2="804" y2="144" stroke="#151519" stroke-width="1"/>
+  <line x1="872" y1="70" x2="872" y2="144" stroke="#151519" stroke-width="1"/>
+
+  <!-- Secondary Carrier Wave -->
+  <path d="M670,107 Q687,82 704,107 T738,107 T772,107 T806,107 T840,107 T874,107 T908,107 T938,107" fill="none" stroke="#3F3F46" stroke-width="1" stroke-dasharray="6 4">
+    <animate attributeName="stroke-dashoffset" from="40" to="0" dur="2.5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Primary Gold Signal Wave -->
+  <path d="M670,107 C682,76 694,138 708,107 C722,76 734,138 748,107 C762,84 774,130 788,107 C802,72 814,142 828,107 C842,80 854,134 868,107 C882,76 894,138 908,107 C920,86 930,126 938,107" fill="none" stroke="url(#goldFade)" stroke-width="1.7" stroke-dasharray="190 40">
+    <animate attributeName="stroke-dashoffset" from="230" to="0" dur="3s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Scanning Laser Playhead -->
+  <line x1="670" y1="71" x2="670" y2="143" stroke="#C6A87C" stroke-width="0.8" stroke-opacity="0.55">
+    <animate attributeName="x1" values="670;938;670" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="670;938;670" dur="6s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Dynamic Hardware Bars -->
+  <text x="668" y="166" class="mono lbl">GPU COMPUTE // CUDA</text>
+  <text x="906" y="166" class="mono val">94%</text>
+  <rect x="668" y="172" width="272" height="5" rx="2" fill="#18181C"/>
+  <rect x="668" y="172" width="252" height="5" rx="2" fill="url(#goldFade)">
+    <animate attributeName="width" values="246;258;240;255;246" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="668" y="198" class="mono lbl">ENGINE // UNREAL · UNITY</text>
+  <text x="900" y="198" class="mono val">144F</text>
+  <rect x="668" y="204" width="272" height="5" rx="2" fill="#18181C"/>
+  <rect x="668" y="204" width="224" height="5" rx="2" fill="#C6A87C">
+    <animate attributeName="width" values="218;234;222;228;218" dur="4.1s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="668" y="230" class="mono lbl">API MESH // .NET · FASTAPI</text>
+  <text x="912" y="230" class="mono val">OK</text>
+  <rect x="668" y="236" width="272" height="5" rx="2" fill="#18181C"/>
+  <rect x="668" y="236" width="238" height="5" rx="2" fill="#8E8E93">
+    <animate attributeName="width" values="232;244;228;240;232" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="668" y="264" class="mono dim">DOCKERIZED · ZERO-ALLOCATION RUNTIME</text>
+</svg>

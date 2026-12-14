@@ -218,21 +218,82 @@ runtime_mode: Building in silence
 
 ---
 
-###### `08 // LIVE TELEMETRY & ANNUAL CADENCE`
+###### `08 // TELEMETRY, CHRONOBIOLOGY & ANNUAL CADENCE`
 
+<!-- LIVE BADGE TELEMETRY STRIP -->
+<p align="center">
+  <img src="https://img.shields.io/github/followers/MardinInc?label=NETWORK%20%2F%2F%20FOLLOWERS&style=flat-square&color=141417&labelColor=0D0D0F" />
+  <img src="https://img.shields.io/github/stars/MardinInc?affiliations=OWNER&label=IMPACT%20%2F%2F%20STARS&style=flat-square&color=C6A87C&labelColor=0D0D0F" />
+  <img src="https://komarev.com/ghpvc/?username=MardinInc&label=TRAFFIC%20%2F%2F%20VIEWS&color=141417&style=flat-square&labelColor=0D0D0F" />
+</p>
+
+<!-- 08.A: FULL-WIDTH EXECUTIVE OVERVIEW & CONTRIBUTION CURVE -->
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=MardinInc&show_icons=true&hide_border=false&border_radius=4&bg_color=0D0D0F&border_color=27272A&title_color=C6A87C&icon_color=C6A87C&text_color=D4D4D8" alt="Metrics" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MardinInc&layout=compact&langs_count=8&hide_border=false&border_radius=4&bg_color=0D0D0F&border_color=27272A&title_color=C6A87C&text_color=D4D4D8" alt="Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MardinInc&theme=dark&bg_color=0D0D0F&border_color=27272A&title_color=C6A87C&text_color=D4D4D8&icon_color=C6A87C&chart_color=C6A87C" width="100%" alt="Executive Summary" />
+</div>
+
+<!-- 08.B — 08.E: 2x2 BENTO ANALYTICS MATRIX -->
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <sub><code>08.A // ACCOUNT THROUGHPUT</code></sub><br/><br/>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MardinInc&theme=dark&hide_logo=true&bg_color=0D0D0F&border_color=27272A&title_color=C6A87C&text_color=D4D4D8&icon_color=C6A87C&chart_color=C6A87C" width="100%" alt="Core Stats" />
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>08.B // 24-HOUR CODING CHRONOBIOLOGY</code></sub><br/><br/>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MardinInc&theme=dark&utcOffset=3&bg_color=0D0D0F&border_color=27272A&title_color=C6A87C&text_color=D4D4D8&icon_color=C6A87C&chart_color=C6A87C" width="100%" alt="Productive Hours" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><code>08.C // REPOSITORY DISTRIBUTION BY LANGUAGE</code></sub><br/><br/>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MardinInc&theme=dark&bg_color=0D0D0F&border_color=27272A&title_color=C6A87C&text_color=D4D4D8&icon_color=C6A87C" width="100%" alt="Languages by Repo" />
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>08.D // COMMIT DENSITY BY LANGUAGE</code></sub><br/><br/>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MardinInc&theme=dark&bg_color=0D0D0F&border_color=27272A&title_color=C6A87C&text_color=D4D4D8&icon_color=C6A87C" width="100%" alt="Languages by Commit" />
+    </td>
+  </tr>
+</table>
+
+<!-- 08.F: ENGINEERING WORKLOAD ALLOCATION (STATIC TELEMETRY TABLE) -->
+<table width="100%">
+  <tr>
+    <td width="30%"><sub><b>COMPUTE & R&D DOMAIN</b></sub></td>
+    <td width="42%"><sub><b>PRIMARY FOCUS</b></sub></td>
+    <td width="28%"><sub><b>WORKLOAD SHARE</b></sub></td>
+  </tr>
+  <tr>
+    <td><sub><code>PERCEPTION / CV</code></sub></td>
+    <td><sub>Real-Time Detection · YOLO · GPU Optimization</sub></td>
+    <td><code>████████░░</code> &nbsp;<sub><b>40%</b></sub></td>
+  </tr>
+  <tr>
+    <td><sub><code>NEURAL ARCHITECTURES</code></sub></td>
+    <td><sub>PyTorch · TensorFlow · Signal & Matrix Processing</sub></td>
+    <td><code>█████░░░░░</code> &nbsp;<sub><b>25%</b></sub></td>
+  </tr>
+  <tr>
+    <td><sub><code>3D ENGINES & SIM</code></sub></td>
+    <td><sub>Unreal Engine C++ · Unity C# · Blender Pipeline</sub></td>
+    <td><code>████░░░░░░</code> &nbsp;<sub><b>20%</b></sub></td>
+  </tr>
+  <tr>
+    <td><sub><code>DISTRIBUTED API</code></sub></td>
+    <td><sub>.NET Core · FastAPI · Blazor · Docker Runtime</sub></td>
+    <td><code>███░░░░░░░</code> &nbsp;<sub><b>15%</b></sub></td>
+  </tr>
+</table>
+
+<!-- 08.G: STREAK CONTINUITY & 365-DAY WAVEFORM -->
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=MardinInc&hide_border=false&border_radius=4&background=0D0D0F&border=27272A&stroke=27272A&ring=C6A87C&fire=C6A87C&currStreakNum=F4F4F6&sideNums=F4F4F6&currStreakLabel=C6A87C&sideLabels=8E8E93&dates=71717A" width="100%" alt="Contribution Continuity" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=MardinInc&hide_border=false&border_radius=4&background=0D0D0F&border=27272A&stroke=27272A&ring=C6A87C&fire=C6A87C&currStreakNum=F4F4F6&sideNums=F4F4F6&currStreakLabel=C6A87C&sideLabels=8E8E93&dates=71717A" width="99%" alt="Contribution Continuity" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MardinInc&days=365&height=280&bg_color=0D0D0F&color=A1A1AA&line=C6A87C&point=F4F4F6&area=true&area_color=C6A87C&hide_border=false&border_color=27272A&radius=4&custom_title=ANNUAL%20COMMIT%20WAVEFORM%20%2F%2F%20365%20DAYS" width="100%" alt="Annual Commit Cadence" />
 </div>
 
-<!-- ГОДОВАЯ СЕЙСМОГРАММА КОММИТОВ (365 ДНЕЙ) -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MardinInc&days=365&height=290&bg_color=0D0D0F&color=A1A1AA&line=C6A87C&point=F4F4F6&area=true&area_color=C6A87C&hide_border=false&border_color=27272A&radius=4&custom_title=ANNUAL%20COMMIT%20TELEMETRY%20%2F%2F%20365%20DAYS" width="99%" alt="Annual Commit Cadence" />
-</div>
 
 
 ---
